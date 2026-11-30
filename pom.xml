@@ -49,7 +49,7 @@
     </scm>
 
     <properties>
-        <groovy.version>6.0.0</groovy.version>
+        <groovy.version>6.0.1</groovy.version>
         <httpclient.version>5.6.5</httpclient.version>
         <jackson-databind.version>2.23.0</jackson-databind.version>
 
